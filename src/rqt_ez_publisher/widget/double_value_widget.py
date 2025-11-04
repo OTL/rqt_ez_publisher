@@ -21,8 +21,8 @@ class DoubleValueWidget(value_widget.ValueWidget):
         self.publish_value(value)
 
     def value_to_slider(self, value):
-        return (value - self._min_spin_box.value()) / (
-            (self._max_spin_box.value() - self._min_spin_box.value())) * 100
+        return int((value - self._min_spin_box.value()) / (
+            (self._max_spin_box.value() - self._min_spin_box.value())) * 100)
 
     def slider_to_value(self, val):
         return self._min_spin_box.value() + (
